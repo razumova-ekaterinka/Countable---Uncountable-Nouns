@@ -1,0 +1,933 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Countable & Uncountable Nouns — 6 класс</title>
+<style>
+@import url('https://cdn.jsdelivr.net/npm/fontsource-nunito@5.0.0/index.css');
+:root{--primary:#4A90D9;--secondary:#FF6B6B;--accent:#FFD93D;--green:#6BCB77;--purple:#A66CFF;--orange:#FF8C42;--pink:#FF6B9D;--bg:#F0F4FF;--text:#2D3436;--text-light:#636E72;--shadow:0 8px 32px rgba(0,0,0,0.1);--radius:20px;--radius-sm:12px}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{height:100%;font-family:'Nunito',sans-serif;color:var(--text);overflow:hidden}
+body{background:linear-gradient(135deg,#E8F0FE 0%,#F0E6FF 50%,#FFF0E6 100%);background-size:400% 400%;animation:bgS 20s ease infinite}
+@keyframes bgS{0%,100%{background-position:0% 50%}50%{background-position:100% 50%}}
+.app{display:flex;flex-direction:column;height:100vh;max-width:1920px;margin:0 auto}
+.hdr{background:linear-gradient(135deg,var(--primary),var(--purple));padding:10px 20px;display:flex;align-items:center;justify-content:space-between;box-shadow:0 4px 20px rgba(74,144,217,0.3);z-index:100;flex-shrink:0;flex-wrap:wrap;gap:8px}
+.hdr h1{color:#fff;font-size:clamp(14px,2.2vw,24px);font-weight:800;text-shadow:2px 2px 4px rgba(0,0,0,0.2)}
+.sp{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.si{background:rgba(255,255,255,0.2);backdrop-filter:blur(10px);padding:5px 12px;border-radius:50px;color:#fff;font-weight:700;font-size:clamp(11px,1.2vw,14px);display:flex;align-items:center;gap:5px;border:1px solid rgba(255,255,255,0.3)}
+.st{background:rgba(255,255,255,0.2);border:1px solid rgba(255,255,255,0.3);border-radius:50%;width:34px;height:34px;display:flex;align-items:center;justify-content:center;cursor:pointer;font-size:16px;color:#fff;transition:all 0.3s}
+.st:hover{background:rgba(255,255,255,0.3);transform:scale(1.1)}
+.tabs{display:flex;gap:5px;padding:8px 16px;background:rgba(255,255,255,0.6);backdrop-filter:blur(10px);overflow-x:auto;scrollbar-width:none;flex-shrink:0}
+.tabs::-webkit-scrollbar{display:none}
+.tb{flex-shrink:0;padding:8px 16px;border:2px solid transparent;border-radius:50px;background:#fff;color:var(--text-light);font-family:'Nunito',sans-serif;font-weight:700;font-size:clamp(11px,1.2vw,14px);cursor:pointer;transition:all 0.3s;white-space:nowrap;box-shadow:0 2px 8px rgba(0,0,0,0.06)}
+.tb:hover{transform:translateY(-2px);box-shadow:0 4px 16px rgba(0,0,0,0.12)}
+.tb.act{background:linear-gradient(135deg,var(--primary),var(--purple));color:#fff;border-color:transparent;box-shadow:0 4px 20px rgba(74,144,217,0.4)}
+.tb .ti{margin-right:5px}
+.ca{flex:1;overflow:hidden;position:relative}
+.tc{display:none;height:100%;overflow-y:auto;padding:16px;animation:fi 0.4s ease}
+.tc.act{display:flex;flex-direction:column}
+@keyframes fi{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
+.tc::-webkit-scrollbar{width:6px}.tc::-webkit-scrollbar-thumb{background:rgba(74,144,217,0.25);border-radius:3px}
+.sti{font-size:clamp(18px,2vw,26px);font-weight:800;margin-bottom:10px;display:flex;align-items:center;gap:8px}
+.rb{background:linear-gradient(135deg,#FFF3E0,#FFF8E1);border:3px solid var(--accent);border-radius:var(--radius);padding:16px;margin:12px 0;box-shadow:0 4px 16px rgba(255,217,61,0.3)}
+.rb.green{background:linear-gradient(135deg,#E8F5E9,#F1F8E9);border-color:var(--green);box-shadow:0 4px 16px rgba(107,203,119,0.3)}
+.rb.blue{background:linear-gradient(135deg,#E3F2FD,#E8EAF6);border-color:var(--primary);box-shadow:0 4px 16px rgba(74,144,217,0.3)}
+.rb.red{background:linear-gradient(135deg,#FFEBEE,#FFF3E0);border-color:var(--secondary);box-shadow:0 4px 16px rgba(255,107,107,0.3)}
+.rb.purple{background:linear-gradient(135deg,#F3E5F5,#EDE7F6);border-color:var(--purple);box-shadow:0 4px 16px rgba(166,108,255,0.3)}
+.rt{font-size:clamp(16px,1.8vw,22px);font-weight:800;margin-bottom:8px}
+.fm{font-size:clamp(18px,2.2vw,28px);font-weight:900;text-align:center;padding:12px;background:rgba(255,255,255,0.7);border-radius:var(--radius-sm);margin:10px 0;letter-spacing:0.5px}
+.fm .hl{color:var(--secondary);text-decoration:underline;text-decoration-style:wavy;text-underline-offset:4px}
+.fm .gt{color:var(--green)}.fm .bt{color:var(--primary)}.fm .rt{color:var(--secondary)}
+.ec{background:#fff;border-radius:var(--radius-sm);padding:12px 16px;margin:8px 0;border-left:4px solid var(--primary);box-shadow:0 2px 8px rgba(0,0,0,0.06);font-size:clamp(15px,1.4vw,18px);line-height:1.5;transition:transform 0.2s}
+.ec:hover{transform:translateX(5px)}
+.ec .w{font-weight:800;color:var(--primary)}
+.ec .t{color:var(--text-light);font-style:italic;font-size:0.88em}
+.tip{background:linear-gradient(135deg,#E8F5E9,#C8E6C9);border-radius:var(--radius-sm);padding:12px 16px;margin:10px 0;border-left:4px solid var(--green);font-size:clamp(14px,1.3vw,17px);line-height:1.5}
+.exc{background:linear-gradient(135deg,#FFEBEE,#FFCDD2);border-radius:var(--radius-sm);padding:12px 16px;margin:10px 0;border-left:4px solid var(--secondary);font-size:clamp(14px,1.3vw,17px);line-height:1.5}
+.exc .ew{font-weight:800;color:var(--secondary)}
+.wl{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0}
+.wt{padding:5px 12px;border-radius:50px;font-weight:700;font-size:clamp(13px,1.2vw,16px)}
+.wt.c{background:#E8F5E9;color:#2E7D32;border:2px solid #A5D6A7}
+.wt.u{background:#FFF3E0;color:#E65100;border:2px solid #FFCC80}
+.wt.b{background:#F3E5F5;color:#6A1B9A;border:2px solid #CE93D8}
+.ct{width:100%;border-collapse:separate;border-spacing:0;border-radius:var(--radius-sm);overflow:hidden;box-shadow:0 2px 8px rgba(0,0,0,0.06);margin:12px 0;font-size:clamp(13px,1.3vw,17px)}
+.ct th{background:linear-gradient(135deg,var(--primary),var(--purple));color:#fff;padding:10px 14px;font-weight:700;text-align:center}
+.ct td{padding:8px 14px;text-align:center;border-bottom:1px solid #E0E0E0}
+.ct tr:nth-child(even) td{background:#F5F5F5}.ct tr:nth-child(odd) td{background:#fff}
+.ti2{width:100%;max-height:22vh;object-fit:contain;border-radius:var(--radius);box-shadow:var(--shadow);margin:10px 0}
+.subs{display:flex;gap:6px;margin-bottom:12px;flex-shrink:0;flex-wrap:wrap}
+.sub{padding:8px 16px;border:2px solid var(--primary);border-radius:50px;background:#fff;color:var(--primary);font-family:'Nunito',sans-serif;font-weight:700;font-size:clamp(11px,1.1vw,14px);cursor:pointer;transition:all 0.3s}
+.sub.act{background:var(--primary);color:#fff}
+.sub:hover{transform:translateY(-2px)}
+.span{display:none;animation:fi 0.4s ease}
+.span.act{display:flex;flex-direction:column;gap:12px}
+.qs{display:flex;flex-direction:column;height:100%}
+.qh{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;flex-shrink:0}
+.qp{display:flex;align-items:center;gap:6px;font-weight:700;font-size:clamp(13px,1.3vw,16px)}
+.pb{width:100px;height:8px;background:#E0E0E0;border-radius:4px;overflow:hidden}
+.pf{height:100%;background:linear-gradient(90deg,var(--green),var(--primary));border-radius:4px;transition:width 0.5s}
+.qsd{font-weight:700;font-size:clamp(13px,1.3vw,16px);color:var(--primary)}
+.qc{background:#fff;border-radius:var(--radius);padding:20px;box-shadow:var(--shadow);flex:1;display:flex;flex-direction:column;animation:si 0.4s ease;min-height:0}
+@keyframes si{from{opacity:0;transform:scale(0.95)}to{opacity:1;transform:scale(1)}}
+.qic{width:100%;max-height:24vh;display:flex;justify-content:center;align-items:center;margin-bottom:12px;flex-shrink:0}
+.qic img{max-width:100%;max-height:100%;object-fit:contain;border-radius:var(--radius-sm)}
+.qq{font-size:clamp(16px,1.8vw,22px);font-weight:800;text-align:center;margin-bottom:12px;line-height:1.4}
+.qq .bl{display:inline-block;min-width:80px;border-bottom:3px dashed var(--primary);margin:0 3px}
+.qo{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:auto;flex-shrink:0}
+.qopt{padding:12px 16px;border:3px solid #E0E0E0;border-radius:var(--radius-sm);background:#fff;font-family:'Nunito',sans-serif;font-size:clamp(15px,1.4vw,19px);font-weight:700;cursor:pointer;transition:all 0.3s;text-align:center}
+.qopt:hover{border-color:var(--primary);background:#F0F4FF;transform:translateY(-2px);box-shadow:0 4px 12px rgba(74,144,217,0.2)}
+.qopt.ok{border-color:var(--green);background:#E8F5E9;color:var(--green);animation:pu 0.5s}
+.qopt.no{border-color:var(--secondary);background:#FFEBEE;color:var(--secondary);animation:sh 0.5s}
+@keyframes pu{0%,100%{transform:scale(1)}50%{transform:scale(1.05)}}
+@keyframes sh{0%,100%{transform:translateX(0)}25%{transform:translateX(-6px)}75%{transform:translateX(6px)}}
+.ae{margin-top:10px;padding:10px 14px;border-radius:var(--radius-sm);font-size:clamp(13px,1.2vw,16px);font-weight:600;display:none}
+.ae.vis{display:block;animation:fi 0.3s}
+.ae.ok{background:#E8F5E9;color:#2E7D32;border:2px solid #A5D6A7}
+.ae.no{background:#FFEBEE;color:#C62828;border:2px solid #EF9A9A}
+.nb{padding:10px 28px;border:none;border-radius:50px;background:linear-gradient(135deg,var(--green),#4CAF50);color:#fff;font-family:'Nunito',sans-serif;font-size:clamp(14px,1.3vw,18px);font-weight:700;cursor:pointer;transition:all 0.3s;box-shadow:0 4px 16px rgba(107,203,119,0.3);margin-top:12px;display:none}
+.nb.vis{display:inline-block;animation:fi 0.3s}
+.nb:hover{transform:translateY(-2px)}
+.qr{text-align:center;padding:20px}
+.rs{font-size:clamp(40px,5vw,70px);font-weight:900;background:linear-gradient(135deg,var(--primary),var(--purple));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+.rst{font-size:clamp(28px,3.5vw,42px);margin:10px 0}
+.rf{font-size:clamp(15px,1.6vw,20px);color:var(--text-light);margin:12px 0;line-height:1.5}
+.rd{display:grid;grid-template-columns:repeat(auto-fit,minmax(110px,1fr));gap:10px;margin:16px 0}
+.rc{background:#fff;border-radius:var(--radius-sm);padding:12px;box-shadow:0 2px 8px rgba(0,0,0,0.06)}
+.rc .la{font-size:clamp(11px,1.1vw,13px);color:var(--text-light);font-weight:600}
+.rc .sc{font-size:clamp(18px,2.2vw,26px);font-weight:800;color:var(--primary)}
+.rb2{padding:12px 32px;border:none;border-radius:50px;background:linear-gradient(135deg,var(--primary),var(--purple));color:#fff;font-family:'Nunito',sans-serif;font-size:clamp(14px,1.4vw,18px);font-weight:700;cursor:pointer;transition:all 0.3s;box-shadow:0 4px 16px rgba(74,144,217,0.4);margin-top:14px}
+.rb2:hover{transform:translateY(-2px)}
+.ss{display:flex;flex-direction:column;align-items:center;justify-content:center;height:100%;text-align:center;gap:16px;padding:20px}
+.ss h2{font-size:clamp(22px,2.8vw,32px);font-weight:900;color:var(--primary)}
+.ss p{font-size:clamp(15px,1.6vw,19px);color:var(--text-light);max-width:450px;line-height:1.5}
+.sb{padding:14px 36px;border:none;border-radius:50px;background:linear-gradient(135deg,var(--primary),var(--purple));color:#fff;font-family:'Nunito',sans-serif;font-size:clamp(16px,1.8vw,22px);font-weight:800;cursor:pointer;transition:all 0.3s;box-shadow:0 6px 24px rgba(74,144,217,0.4);animation:bo 2s ease infinite}
+@keyframes bo{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
+.sb:hover{transform:translateY(-3px)}
+.ta2{background:#fff;border-radius:var(--radius);padding:20px;box-shadow:var(--shadow)}
+.ta2 h3{font-size:clamp(16px,1.8vw,22px);font-weight:800;margin-bottom:12px;color:var(--purple)}
+.txp{font-size:clamp(15px,1.5vw,19px);line-height:2.2;padding:16px;background:#F8F9FF;border-radius:var(--radius-sm);border:2px solid #E8EAF6;margin-bottom:16px;word-wrap:break-word}
+.blk-wrap{display:inline-block;vertical-align:middle;margin:0 4px}
+.blk-hint{font-size:clamp(13px,1.2vw,16px);font-weight:700;color:var(--purple);margin-bottom:4px;text-align:center;white-space:nowrap}
+.blk{display:inline-block;width:140px;min-width:120px;border:none;border-bottom:3px dashed var(--purple);background:rgba(166,108,255,0.06);font-family:'Nunito',sans-serif;font-size:clamp(14px,1.4vw,17px);font-weight:700;color:var(--text);text-align:center;outline:none;padding:6px 8px;border-radius:6px 6px 0 0}
+.blk:focus{border-bottom-color:var(--primary);background:rgba(74,144,217,0.12)}
+.blk.ok{border-bottom-color:var(--green);border-bottom-style:solid;background:rgba(107,203,119,0.12);color:var(--green)}
+.blk.no{border-bottom-color:var(--secondary);border-bottom-style:solid;background:rgba(255,107,107,0.12);color:var(--secondary)}
+.tcb{padding:10px 28px;border:none;border-radius:50px;background:linear-gradient(135deg,var(--orange),var(--secondary));color:#fff;font-family:'Nunito',sans-serif;font-size:clamp(14px,1.3vw,17px);font-weight:700;cursor:pointer;transition:all 0.3s;box-shadow:0 4px 16px rgba(255,107,107,0.3)}
+.tcb:hover{transform:translateY(-2px)}
+.tr{margin-top:12px;padding:12px;border-radius:var(--radius-sm);font-size:clamp(14px,1.3vw,17px);font-weight:700;display:none}
+.tr.vis{display:block;animation:fi 0.3s}
+.tr.ok{background:#E8F5E9;color:#2E7D32;border:2px solid #A5D6A7}
+.tr.no{background:#FFEBEE;color:#C62828;border:2px solid #EF9A9A}
+.jc{display:flex;flex-direction:column;height:100%}
+.jhd{text-align:center;margin-bottom:12px;flex-shrink:0}
+.jhd h2{font-size:clamp(24px,3vw,36px);font-weight:900;background:linear-gradient(135deg,#1a237e,#4a148c);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+.jsc{font-size:clamp(18px,2vw,26px);font-weight:800;color:var(--accent);text-shadow:2px 2px 4px rgba(0,0,0,0.2)}
+.jg{flex:1;display:grid;grid-template-columns:repeat(5,1fr);grid-template-rows:auto repeat(5,1fr);gap:6px;min-height:0}
+.jcat{background:linear-gradient(135deg,#1a237e,#4a148c);color:#fff;padding:8px 4px;border-radius:var(--radius-sm);font-weight:800;font-size:clamp(11px,1.1vw,15px);text-align:center;display:flex;align-items:center;justify-content:center;text-shadow:1px 1px 2px rgba(0,0,0,0.3)}
+.jcl{background:linear-gradient(135deg,#1565C0,#42A5F5);color:#fff;border-radius:var(--radius-sm);font-weight:900;font-size:clamp(16px,2vw,28px);display:flex;align-items:center;justify-content:center;cursor:pointer;transition:all 0.3s;text-shadow:2px 2px 4px rgba(0,0,0,0.2);box-shadow:0 4px 12px rgba(21,101,192,0.3)}
+.jcl:hover{transform:scale(1.05);box-shadow:0 6px 20px rgba(21,101,192,0.5)}
+.jcl.used{background:#555;cursor:default;opacity:0.4;pointer-events:none;transform:none;box-shadow:none}
+.jm{display:none;position:fixed;top:0;left:0;width:100%;height:100%;background:rgba(0,0,0,0.85);z-index:500;align-items:center;justify-content:center}
+.jm.act{display:flex}
+.jmc{background:#fff;border-radius:var(--radius);padding:24px;max-width:600px;width:90%;max-height:85vh;overflow-y:auto;text-align:center;box-shadow:0 8px 40px rgba(0,0,0,0.3);animation:sI 0.3s}
+@keyframes sI{from{transform:scale(0.8);opacity:0}to{transform:scale(1);opacity:1}}
+.jmc h3{font-size:clamp(18px,2.2vw,26px);font-weight:800;color:#1a237e;margin-bottom:8px}
+.jmc .pts{font-size:clamp(20px,2.5vw,32px);font-weight:900;color:var(--primary);margin-bottom:12px}
+.jmc .qt{font-size:clamp(16px,1.8vw,22px);font-weight:700;margin-bottom:16px;line-height:1.4}
+.jmc .qi{max-width:100%;max-height:20vh;object-fit:contain;border-radius:var(--radius-sm);margin-bottom:12px}
+.ji{width:80%;max-width:300px;padding:12px 18px;border:3px solid #E0E0E0;border-radius:var(--radius-sm);font-family:'Nunito',sans-serif;font-size:clamp(16px,1.6vw,22px);font-weight:700;text-align:center;outline:none;transition:border-color 0.3s}
+.ji:focus{border-color:var(--primary);box-shadow:0 0 0 4px rgba(74,144,217,0.15)}
+.ji.ok{border-color:var(--green);background:#E8F5E9}
+.ji.no{border-color:var(--secondary);background:#FFEBEE}
+.jsb{padding:10px 28px;border:none;border-radius:50px;background:linear-gradient(135deg,#1a237e,#4a148c);color:#fff;font-family:'Nunito',sans-serif;font-size:clamp(14px,1.3vw,18px);font-weight:700;cursor:pointer;transition:all 0.3s;margin:12px 6px 0;box-shadow:0 4px 16px rgba(26,35,126,0.3)}
+.jsb:hover{transform:translateY(-2px)}
+.jfb{margin-top:12px;font-size:clamp(14px,1.4vw,18px);font-weight:700;min-height:24px}
+.jcb{padding:10px 24px;border:none;border-radius:50px;background:#E0E0E0;color:var(--text);font-family:'Nunito',sans-serif;font-size:clamp(13px,1.2vw,16px);font-weight:700;cursor:pointer;transition:all 0.3s;margin-top:12px}
+.jcb:hover{background:#ccc}
+.gs{display:flex;flex-direction:column;height:100%}
+.gn{display:flex;gap:6px;margin-bottom:10px;flex-shrink:0;flex-wrap:wrap}
+.gnb{padding:8px 16px;border:2px solid var(--primary);border-radius:50px;background:#fff;color:var(--primary);font-family:'Nunito',sans-serif;font-weight:700;font-size:clamp(11px,1.1vw,14px);cursor:pointer;transition:all 0.3s}
+.gnb.act{background:var(--primary);color:#fff}
+.gnb:hover{transform:translateY(-2px)}
+.gco{flex:1;overflow-y:auto;min-height:0}
+.gp{display:none;height:100%;animation:fi 0.4s}
+.gp.act{display:flex;flex-direction:column}
+.mg,.mc2,.wg{display:flex;flex-direction:column;height:100%}
+.mi{background:linear-gradient(135deg,#E3F2FD,#E8EAF6);border-radius:var(--radius-sm);padding:12px 16px;margin-bottom:12px;font-size:clamp(14px,1.4vw,17px);font-weight:700;text-align:center;flex-shrink:0}
+.msb{display:flex;justify-content:center;gap:16px;padding:8px;flex-shrink:0}
+.msb span{font-weight:700;font-size:clamp(13px,1.3vw,16px)}
+.ma{flex:1;display:flex;flex-direction:column;min-height:0}
+.mwg{display:flex;gap:14px;flex:1;min-height:0}
+.mcol{flex:1;display:flex;flex-direction:column;gap:6px;overflow-y:auto}
+.mct{text-align:center;font-weight:800;font-size:clamp(14px,1.5vw,18px);padding:8px;border-radius:var(--radius-sm);margin-bottom:6px;flex-shrink:0}
+.mct.co{background:linear-gradient(135deg,#E8F5E9,#C8E6C9);color:#2E7D32}
+.mct.un{background:linear-gradient(135deg,#FFF3E0,#FFE0B2);color:#E65100}
+.mwc{padding:10px 14px;border-radius:var(--radius-sm);font-size:clamp(14px,1.4vw,18px);font-weight:700;text-align:center;cursor:pointer;transition:all 0.3s;border:3px solid #E0E0E0;background:#fff;box-shadow:0 2px 8px rgba(0,0,0,0.06);flex-shrink:0}
+.mwc:hover{transform:translateY(-2px);box-shadow:0 4px 12px rgba(0,0,0,0.1)}
+.mwc.sel{border-color:var(--primary);background:#E3F2FD;transform:scale(1.05)}
+.mwc.mat{border-color:var(--green);background:#E8F5E9;opacity:0.6;pointer-events:none}
+.mwc.wf{border-color:var(--secondary);background:#FFEBEE;animation:sh 0.5s}
+.mqa{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px}
+.mcs{font-size:clamp(18px,2.2vw,26px);font-weight:800;text-align:center;line-height:1.4}
+.mcs .bl{display:inline-block;min-width:100px;border-bottom:3px dashed var(--purple);margin:0 3px}
+.mco{display:flex;gap:12px;flex-wrap:wrap;justify-content:center}
+.mcop{padding:12px 24px;border:3px solid #E0E0E0;border-radius:var(--radius-sm);background:#fff;font-family:'Nunito',sans-serif;font-size:clamp(16px,1.8vw,22px);font-weight:700;cursor:pointer;transition:all 0.3s}
+.mcop:hover{border-color:var(--purple);background:#F3E5F5;transform:translateY(-3px);box-shadow:0 6px 16px rgba(166,108,255,0.2)}
+.mcop.ok{border-color:var(--green);background:#E8F5E9;color:var(--green)}
+.mcop.no{border-color:var(--secondary);background:#FFEBEE;color:var(--secondary)}
+.mfb{font-size:clamp(15px,1.4vw,18px);font-weight:700;min-height:24px;text-align:center}
+.mnv,.wnv{display:flex;justify-content:center;gap:10px;padding:12px;flex-shrink:0}
+.wa{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;padding:16px}
+.wse{font-size:clamp(18px,2.2vw,26px);font-weight:800;text-align:center;line-height:1.4}
+.wse .bl{display:inline-block;min-width:100px;border-bottom:3px dashed var(--orange);margin:0 3px}
+.wi{width:100%;max-width:350px;padding:12px 18px;border:3px solid #E0E0E0;border-radius:var(--radius-sm);font-family:'Nunito',sans-serif;font-size:clamp(16px,1.8vw,22px);font-weight:700;text-align:center;outline:none;transition:border-color 0.3s}
+.wi:focus{border-color:var(--orange);box-shadow:0 0 0 4px rgba(255,140,66,0.15)}
+.wi.ok{border-color:var(--green);background:#E8F5E9}
+.wi.no{border-color:var(--secondary);background:#FFEBEE}
+.wh{font-size:clamp(13px,1.2vw,16px);color:var(--text-light);font-weight:600;min-height:20px}
+.wcb{padding:10px 28px;border:none;border-radius:50px;background:linear-gradient(135deg,var(--orange),var(--secondary));color:#fff;font-family:'Nunito',sans-serif;font-size:clamp(14px,1.3vw,18px);font-weight:700;cursor:pointer;transition:all 0.3s;box-shadow:0 4px 16px rgba(255,107,107,0.3)}
+.wcb:hover{transform:translateY(-2px)}
+.wcb:disabled{opacity:0.5;cursor:not-allowed;transform:none}
+.conf{position:fixed;top:0;left:0;width:100%;height:100%;pointer-events:none;z-index:1000}
+.cfp{position:absolute;width:10px;height:10px;border-radius:2px;animation:cf 3s ease-out forwards}
+@keyframes cf{0%{transform:translateY(-100vh) rotate(0deg);opacity:1}100%{transform:translateY(100vh) rotate(720deg);opacity:0}}
+@media(max-width:768px){.qo{grid-template-columns:1fr}.mwg{flex-direction:column}.jg{gap:3px}.jcat,.jcl{padding:4px 2px;font-size:clamp(10px,1vw,13px)}.hdr{padding:8px 12px}.tc{padding:10px}.blk{width:130px}}
+</style>
+</head>
+<body>
+<div class="app">
+<div class="hdr">
+<h1>📚 Countable & Uncountable Nouns</h1>
+<div class="sp">
+<div class="si">⭐ <span id="tScore">0</span> баллов</div>
+<div class="si">✅ <span id="tCorrect">0</span> верных</div>
+<button class="st" id="sToggle" onclick="toggleSound()">🔊</button>
+</div>
+</div>
+
+<div class="tabs" id="mainTabs">
+<button class="tb act" data-tab="tab-countable"><span class="ti">🍎</span>Countable</button>
+<button class="tb" data-tab="tab-uncountable"><span class="ti">💧</span>Uncountable</button>
+<button class="tb" data-tab="tab-exceptions"><span class="ti">⚠️</span>Exceptions</button>
+<button class="tb" data-tab="tab-both"><span class="ti">🔄</span>Both</button>
+<button class="tb" data-tab="tab-games"><span class="ti">🎮</span>Games</button>
+<button class="tb" data-tab="tab-jeopardy"><span class="ti">🏆</span>Jeopardy!</button>
+</div>
+
+<div class="ca">
+
+<!-- COUNTABLE -->
+<div class="tc act" id="tab-countable">
+<div class="subs">
+<button class="sub act" data-section="countable" data-sub="theory">📖 Теория</button>
+<button class="sub" data-section="countable" data-sub="activity">✍️ Впиши ответы</button>
+<button class="sub" data-section="countable" data-sub="quiz">🎯 Квиз</button>
+</div>
+<div class="span act" id="countable-theory">
+<h2 class="sti">🍎 Countable Nouns</h2>
+<div class="rb green"><div class="rt">✅ Что это?</div><p style="font-size:clamp(14px,1.4vw,17px);line-height:1.5">Это слова, которые <strong>можно посчитать</strong>! Один, два, три... 🎯</p></div>
+<div class="rb blue"><div class="rt">📐 Формулы</div><div class="fm"><span class="bt">a / an</span> + сущ. (ед.ч.)<br><span class="gt">many</span> + сущ. (мн.ч.)<br><span class="bt">How many...?</span> — Сколько...?</div></div>
+<div class="rb"><div class="rt">📐 Множественное число</div><div class="fm">сущ. + <span class="hl">-s</span> / <span class="hl">-es</span></div>
+<div class="ec"><span class="w">apple → apples</span> <span class="t">яблоко → яблоки</span></div>
+<div class="ec"><span class="w">book → books</span> <span class="t">книга → книги</span></div>
+<div class="ec"><span class="w">bus → buses</span> <span class="t">автобус → автобусы</span></div>
+<div class="ec"><span class="w">child → children</span> <span class="t">ребёнок → дети</span></div>
+</div>
+<div class="tip">💡 <strong>Запомни:</strong> Перед исчисляемым в ед.ч. <strong>всегда</strong> нужен артикль <em>a/an</em> или другое слово!</div>
+<h3 style="margin:12px 0 6px;font-size:clamp(16px,1.6vw,20px)">📝 Примеры:</h3>
+<div class="ec">I have <span class="w">two apples</span>. — У меня два яблока.</div>
+<div class="ec">There are <span class="w">many books</span> on the table. — На столе много книг.</div>
+<div class="ec"><span class="w">How many students</span> are in the class? — Сколько учеников в классе?</div>
+<img class="ti2" src="https://image.qwenlm.ai/public_source/500b99b8-5e5c-4fdd-8b00-d002db2b756d/12d9a7c29-b3c8-4a54-b9d7-792809c73484.png" alt="Apple" loading="lazy">
+<div class="wl"><span class="wt c">apple</span><span class="wt c">book</span><span class="wt c">dog</span><span class="wt c">pen</span><span class="wt c">chair</span><span class="wt c">car</span><span class="wt c">cat</span><span class="wt c">flower</span></div>
+</div>
+<div class="span" id="countable-activity">
+<div class="ta2"><h3>✍️ Вставь слова в текст (Countable)</h3><p style="font-size:clamp(13px,1.2vw,16px);color:var(--text-light);margin-bottom:10px">Прочитай текст и впиши правильную форму слова.</p><div class="txp" id="countable-text"></div><div style="text-align:center"><button class="tcb" onclick="checkText('countable')">✅ Проверить</button></div><div class="tr" id="countable-tr"></div></div>
+</div>
+<div class="span" id="countable-quiz">
+<div id="cq-start" class="ss"><h2>🍎 Countable Quiz</h2><p>10 вопросов с картинками! Проверь себя! 🎨</p><button class="sb" onclick="startQuiz('countable')">🚀 Начать!</button></div>
+<div id="cq-cont" style="display:none"><div class="qs"><div class="qh"><div class="qp">Вопрос <span id="cq-n">1</span>/10 <div class="pb"><div class="pf" id="cq-p" style="width:10%"></div></div></div><div class="qsd">✅ <span id="cq-sc">0</span>/10</div></div><div class="qc" id="cq-c"></div></div></div>
+</div>
+</div>
+
+<!-- UNCOUNTABLE -->
+<div class="tc" id="tab-uncountable">
+<div class="subs">
+<button class="sub act" data-section="uncountable" data-sub="theory">📖 Теория</button>
+<button class="sub" data-section="uncountable" data-sub="activity">✍️ Впиши ответы</button>
+<button class="sub" data-section="uncountable" data-sub="quiz">🎯 Квиз</button>
+</div>
+<div class="span act" id="uncountable-theory">
+<h2 class="sti">💧 Uncountable Nouns</h2>
+<div class="rb red"><div class="rt">🚫 Что это?</div><p style="font-size:clamp(14px,1.4vw,17px);line-height:1.5">Это слова, которые <strong>НЕЛЬЗЯ посчитать</strong> поштучно! Они <strong>всегда в единственном числе</strong>! 🚫</p></div>
+<div class="rb blue"><div class="rt">📐 Формулы</div><div class="fm"><span class="rt">some / any</span> + неисчисляемое<br><span class="bt">much</span> + неисчисляемое<br><span class="bt">How much...?</span> — Сколько...?</div></div>
+<div class="rb purple"><div class="rt">❌ Чего НЕЛЬЗЯ</div><div class="fm">❌ <span class="hl">a / an</span> + неисчисляемое<br>❌ неисчисляемое + <span class="hl">-s</span><br>❌ <span class="hl">many</span> + неисчисляемое</div></div>
+<div class="tip">💡 <strong>Как измерить?</strong> a <strong>glass</strong> of water, a <strong>bottle</strong> of milk, a <strong>piece</strong> of bread</div>
+<h3 style="margin:12px 0 6px;font-size:clamp(16px,1.6vw,20px)">📝 Примеры:</h3>
+<div class="ec">I need <span class="w">some water</span>. — Мне нужно немного воды.</div>
+<div class="ec">There is <span class="w">a lot of milk</span> in the fridge. — В холодильнике много молока.</div>
+<div class="ec"><span class="w">How much rice</span> do we need? — Сколько риса нам нужно?</div>
+<img class="ti2" src="https://image.qwenlm.ai/public_source/500b99b8-5e5c-4fdd-8b00-d002db2b756d/105c4f037-a9d0-4047-ae87-81453ca5eaa0.png" alt="Water" loading="lazy">
+<div class="wl"><span class="wt u">water</span><span class="wt u">milk</span><span class="wt u">rice</span><span class="wt u">bread</span><span class="wt u">sugar</span><span class="wt u">cheese</span><span class="wt u">juice</span><span class="wt u">coffee</span></div>
+</div>
+<div class="span" id="uncountable-activity">
+<div class="ta2"><h3>✍️ Вставь слова в текст (Uncountable)</h3><p style="font-size:clamp(13px,1.2vw,16px);color:var(--text-light);margin-bottom:10px">Прочитай текст и впиши правильную форму слова.</p><div class="txp" id="uncountable-text"></div><div style="text-align:center"><button class="tcb" onclick="checkText('uncountable')">✅ Проверить</button></div><div class="tr" id="uncountable-tr"></div></div>
+</div>
+<div class="span" id="uncountable-quiz">
+<div id="uq-start" class="ss"><h2>💧 Uncountable Quiz</h2><p>10 вопросов с картинками! Проверь себя! 🎨</p><button class="sb" onclick="startQuiz('uncountable')">🚀 Начать!</button></div>
+<div id="uq-cont" style="display:none"><div class="qs"><div class="qh"><div class="qp">Вопрос <span id="uq-n">1</span>/10 <div class="pb"><div class="pf" id="uq-p" style="width:10%"></div></div></div><div class="qsd">✅ <span id="uq-sc">0</span>/10</div></div><div class="qc" id="uq-c"></div></div></div>
+</div>
+</div>
+
+<!-- EXCEPTIONS -->
+<div class="tc" id="tab-exceptions">
+<div class="subs">
+<button class="sub act" data-section="exceptions" data-sub="theory">📖 Теория</button>
+<button class="sub" data-section="exceptions" data-sub="activity">✍️ Впиши ответы</button>
+<button class="sub" data-section="exceptions" data-sub="quiz">🎯 Квиз</button>
+</div>
+<div class="span act" id="exceptions-theory">
+<h2 class="sti">⚠️ Exceptions & Tricky Words</h2>
+<div class="exc"><div class="rt">🚨 Всегда неисчисляемые!</div><p style="font-size:clamp(14px,1.4vw,17px);line-height:1.5">Эти слова <strong>ВСЕГДА</strong> неисчисляемые, даже если кажутся иначе:</p>
+<div class="wl"><span class="wt u">news</span><span class="wt u">information</span><span class="wt u">money</span><span class="wt u">furniture</span><span class="wt u">luggage</span><span class="wt u">advice</span><span class="wt u">homework</span><span class="wt u">weather</span></div>
+</div>
+<div class="rb red"><div class="rt">📐 Правила</div><div class="fm"><span class="rt">some / any</span> + эти слова<br><span class="bt">much</span> + эти слова<br>❌ <span class="hl">a / an</span> + эти слова<br>❌ эти слова + <span class="hl">-s</span></div></div>
+<div class="tip">💡 <strong>Важно:</strong> <em>news</em> заканчивается на -s, но это <strong>не мн.ч.</strong>! The news <strong>is</strong> interesting.</div>
+<h3 style="margin:12px 0 6px;font-size:clamp(16px,1.6vw,20px)">📝 Примеры:</h3>
+<div class="ec">The <span class="w">news</span> is good today. — Новости сегодня хорошие.</div>
+<div class="ec">I need some <span class="w">information</span>. — Мне нужна информация.</div>
+<div class="ec">She has a lot of <span class="w">money</span>. — У неё много денег.</div>
+<div class="ec">I have a lot of <span class="w">homework</span>. — У меня много домашней работы.</div>
+<img class="ti2" src="https://image.qwenlm.ai/public_source/500b99b8-5e5c-4fdd-8b00-d002db2b756d/1d4952654-a357-46f1-a592-5e8a106effe3.png" alt="News" loading="lazy">
+</div>
+<div class="span" id="exceptions-activity">
+<div class="ta2"><h3>✍️ Вставь слова в текст (Exceptions)</h3><p style="font-size:clamp(13px,1.2vw,16px);color:var(--text-light);margin-bottom:10px">Прочитай текст и впиши правильную форму слова.</p><div class="txp" id="exceptions-text"></div><div style="text-align:center"><button class="tcb" onclick="checkText('exceptions')">✅ Проверить</button></div><div class="tr" id="exceptions-tr"></div></div>
+</div>
+<div class="span" id="exceptions-quiz">
+<div id="eq-start" class="ss"><h2>⚠️ Exceptions Quiz</h2><p>10 вопросов с картинками! Проверь себя! 🎨</p><button class="sb" onclick="startQuiz('exceptions')">🚀 Начать!</button></div>
+<div id="eq-cont" style="display:none"><div class="qs"><div class="qh"><div class="qp">Вопрос <span id="eq-n">1</span>/10 <div class="pb"><div class="pf" id="eq-p" style="width:10%"></div></div></div><div class="qsd">✅ <span id="eq-sc">0</span>/10</div></div><div class="qc" id="eq-c"></div></div></div>
+</div>
+</div>
+
+<!-- BOTH -->
+<div class="tc" id="tab-both">
+<div class="subs">
+<button class="sub act" data-section="both" data-sub="theory">📖 Теория</button>
+<button class="sub" data-section="both" data-sub="activity">✍️ Впиши ответы</button>
+<button class="sub" data-section="both" data-sub="quiz">🎯 Квиз</button>
+</div>
+<div class="span act" id="both-theory">
+<h2 class="sti">🔄 Words that can be BOTH</h2>
+<div class="rb purple"><div class="rt">🔄 Двойные слова</div><p style="font-size:clamp(14px,1.4vw,17px);line-height:1.5">Некоторые слова меняют значение! <strong>Countable</strong> = предмет. <strong>Uncountable</strong> = вещество/материал.</p></div>
+<table class="ct"><tr><th>Слово</th><th>Countable (предмет)</th><th>Uncountable (вещество)</th></tr><tr><td><strong>hair</strong></td><td>one hair — один волосок</td><td>hair — волосы (все)</td></tr><tr><td><strong>glass</strong></td><td>glasses — очки/стаканы</td><td>glass — стекло</td></tr><tr><td><strong>paper</strong></td><td>a paper — статья</td><td>paper — бумага</td></tr><tr><td><strong>chicken</strong></td><td>a chicken — курица (птица)</td><td>chicken — курица (мясо)</td></tr><tr><td><strong>light</strong></td><td>lights — лампочки</td><td>light — свет</td></tr><tr><td><strong>room</strong></td><td>rooms — комнаты</td><td>room — место</td></tr></table>
+<h3 style="margin:12px 0 6px;font-size:clamp(16px,1.6vw,20px)">📝 Примеры:</h3>
+<div class="ec">There is <span class="w">a hair</span> in my soup! — В моём супе волосок! (countable)</div>
+<div class="ec">She has long <span class="w">hair</span>. — У неё длинные волосы. (uncountable)</div>
+<div class="ec">Turn on the <span class="w">lights</span>. — Включи лампочки. (countable)</div>
+<div class="ec">The <span class="w">light</span> is too bright. — Свет слишком яркий. (uncountable)</div>
+<img class="ti2" src="https://image.qwenlm.ai/public_source/500b99b8-5e5c-4fdd-8b00-d002db2b756d/1a78c5f24-09e8-4331-93ec-61b318aafd38.png" alt="Hair" loading="lazy">
+<div class="wl"><span class="wt b">hair</span><span class="wt b">glass</span><span class="wt b">paper</span><span class="wt b">chicken</span><span class="wt b">light</span><span class="wt b">room</span></div>
+</div>
+<div class="span" id="both-activity">
+<div class="ta2"><h3>✍️ Вставь слова в текст (Both)</h3><p style="font-size:clamp(13px,1.2vw,16px);color:var(--text-light);margin-bottom:10px">Прочитай текст и впиши правильную форму слова.</p><div class="txp" id="both-text"></div><div style="text-align:center"><button class="tcb" onclick="checkText('both')">✅ Проверить</button></div><div class="tr" id="both-tr"></div></div>
+</div>
+<div class="span" id="both-quiz">
+<div id="bq-start" class="ss"><h2>🔄 Both Words Quiz</h2><p>10 вопросов с картинками! Проверь себя! 🎨</p><button class="sb" onclick="startQuiz('both')">🚀 Начать!</button></div>
+<div id="bq-cont" style="display:none"><div class="qs"><div class="qh"><div class="qp">Вопрос <span id="bq-n">1</span>/10 <div class="pb"><div class="pf" id="bq-p" style="width:10%"></div></div></div><div class="qsd">✅ <span id="bq-sc">0</span>/10</div></div><div class="qc" id="bq-c"></div></div></div>
+</div>
+</div>
+
+<!-- GAMES -->
+<div class="tc" id="tab-games">
+<div class="gs">
+<div class="gn" id="gamesNav">
+<button class="gnb act" data-game="game1">🎯 Найди пару</button>
+<button class="gnb" data-game="game2">🤔 Выбери ответ</button>
+<button class="gnb" data-game="game3">✍️ Напиши сам</button>
+</div>
+<div class="gco">
+<div class="gp act" id="game1">
+<div class="mg">
+<div class="mi">🎯 Нажми на слово слева, потом на правильную категорию справа!</div>
+<div class="msb"><span>✅ Верно: <span id="mc-c">0</span></span><span>❌ Ошибки: <span id="mc-w">0</span></span><span>📊 Осталось: <span id="mc-r">10</span></span></div>
+<div class="ma"><div class="mwg"><div class="mcol" id="mL"><div class="mct co">🍎 Слова</div></div><div class="mcol" id="mR"><div class="mct un">Категория</div></div></div></div>
+<div style="text-align:center;padding:10px"><button class="rb2" onclick="initMatch()">🔄 Заново</button></div>
+</div></div>
+<div class="gp" id="game2">
+<div class="mc2">
+<div class="mi">🤔 Выбери правильный вариант для каждого предложения!</div>
+<div class="msb"><span>✅ Верно: <span id="m2-c">0</span></span><span>❌ Ошибки: <span id="m2-w">0</span></span><span>Вопрос: <span id="m2-n">1</span>/10</span></div>
+<div class="mqa" id="m2-area"></div>
+<div class="mnv"><button class="nb vis" id="m2-next" onclick="nextMC()" style="display:none">Далее →</button></div>
+</div></div>
+<div class="gp" id="game3">
+<div class="wg">
+<div class="mi">✍️ Напиши правильную форму слова в пропуск!</div>
+<div class="msb"><span>✅ Верно: <span id="w3-c">0</span></span><span>❌ Ошибки: <span id="w3-w">0</span></span><span>📊 Вопрос: <span id="w3-n">1</span>/10</span></div>
+<div class="wa" id="w3-area"></div>
+<div class="wnv"><button class="wcb" id="w3-check" onclick="checkWR()">✅ Проверить</button><button class="nb" id="w3-next" onclick="nextWR()">Далее →</button></div>
+</div></div>
+</div>
+</div>
+</div>
+
+<!-- JEOPARDY -->
+<div class="tc" id="tab-jeopardy">
+<div class="jc">
+<div class="jhd"><h2>🏆 JEOPARDY!</h2><div class="jsc">💰 Очки: <span id="j-score">0</span></div></div>
+<div class="jg" id="j-grid"></div>
+</div>
+</div>
+
+</div>
+</div>
+
+<!-- Jeopardy Modal -->
+<div class="jm" id="j-modal">
+<div class="jmc">
+<h3 id="jm-cat"></h3>
+<div class="pts" id="jm-pts"></div>
+<img class="qi" id="jm-img" src="" alt="" loading="lazy" style="display:none">
+<div class="qt" id="qm-q"></div>
+<input type="text" class="ji" id="jm-in" placeholder="Впиши ответ..." autocomplete="off">
+<div><button class="jsb" id="jm-sub" onclick="submitJ()">Ответить!</button></div>
+<div class="jfb" id="jm-fb"></div>
+<div id="jm-nw" style="display:none"><button class="jcb" onclick="closeJ()">OK, продолжить</button></div>
+</div>
+</div>
+
+<div class="conf" id="conf"></div>
+
+<script>
+let soundOn=true,audioCtx;
+function initA(){if(!audioCtx)audioCtx=new(window.AudioContext||window.webkitAudioContext)}
+function toggleSound(){soundOn=!soundOn;document.getElementById('sToggle').textContent=soundOn?'🔊':'🔇'}
+function playS(t){
+if(!soundOn)return;initA();
+const o=audioCtx.createOscillator(),g=audioCtx.createGain();o.connect(g);g.connect(audioCtx.destination);
+if(t==='ok'){o.frequency.setValueAtTime(523,audioCtx.currentTime);o.frequency.setValueAtTime(659,audioCtx.currentTime+0.1);o.frequency.setValueAtTime(784,audioCtx.currentTime+0.2);g.gain.setValueAtTime(0.3,audioCtx.currentTime);g.gain.exponentialRampToValueAtTime(0.01,audioCtx.currentTime+0.4);o.start(audioCtx.currentTime);o.stop(audioCtx.currentTime+0.4)}
+else if(t==='no'){o.frequency.setValueAtTime(200,audioCtx.currentTime);o.frequency.setValueAtTime(150,audioCtx.currentTime+0.15);g.gain.setValueAtTime(0.3,audioCtx.currentTime);g.gain.exponentialRampToValueAtTime(0.01,audioCtx.currentTime+0.3);o.start(audioCtx.currentTime);o.stop(audioCtx.currentTime+0.3)}
+else if(t==='click'){o.frequency.setValueAtTime(800,audioCtx.currentTime);g.gain.setValueAtTime(0.15,audioCtx.currentTime);g.gain.exponentialRampToValueAtTime(0.01,audioCtx.currentTime+0.1);o.start(audioCtx.currentTime);o.stop(audioCtx.currentTime+0.1)}
+else if(t==='win'){[523,659,784,1047].forEach((f,i)=>{const o2=audioCtx.createOscillator(),g2=audioCtx.createGain();o2.connect(g2);g2.connect(audioCtx.destination);o2.frequency.setValueAtTime(f,audioCtx.currentTime+i*0.15);g2.gain.setValueAtTime(0.2,audioCtx.currentTime+i*0.15);g2.gain.exponentialRampToValueAtTime(0.01,audioCtx.currentTime+i*0.15+0.3);o2.start(audioCtx.currentTime+i*0.15);o2.stop(audioCtx.currentTime+i*0.15+0.3)})}
+}
+
+const I={
+apple:'https://image.qwenlm.ai/public_source/500b99b8-5e5c-4fdd-8b00-d002db2b756d/12d9a7c29-b3c8-4a54-b9d7-792809c73484.png',
+books:'https://image.qwenlm.ai/public_source/500b99b8-5e5c-4fdd-8b00-d002db2b756d/1c3f18283-e79c-4d52-93ef-a52297c58572.png',
+dog:'https://image.qwenlm.ai/public_source/500b99b8-5e5c-4fdd-8b00-d002db2b756d/16248c673-2d30-4e8c-987a-6cbdca22d345.png',
+pen:'https://image.qwenlm.ai/public_source/500b99b8-5e5c-4fdd-8b00-d002db2b756d/194960ebd-3858-41ea-b737-cf3c9cf71005.png',
+chair:'https://image.qwenlm.ai/public_source/500b99b8-5e5c-4fdd-8b00-d002db2b756d/149e0b230-1879-4a91-b605-a34004f5ccc4.png',
+car:'https://image.qwenlm.ai/public_source/500b99b8-5e5c-4fdd-8b00-d002db2b756d/1d8f1363d-b2ad-43d2-95c1-91cc853594a2.png',
+tree:'https://image.qwenlm.ai/public_source/500b99b8-5e5c-4fdd-8b00-d002db2b756d/1332342f4-f9c4-4817-a006-b0c40a128467.png',
+student:'https://image.qwenlm.ai/public_source/500b99b8-5e5c-4fdd-8b00-d002db2b756d/19f206cd0-875d-4ed1-908d-f49ed350fb5c.png',
+cat:'https://image.qwenlm.ai/public_source/500b99b8-5e5c-4fdd-8b00-d002db2b756d/19d879d27-71c8-4764-8de1-a0beff2435d2.png',
+flowers:'https://image.qwenlm.ai/public_source/500b99b8-5e5c-4fdd-8b00-d002db2b756d/185fd1693-d2cf-4fe3-afe0-d7f5e1bfbcf1.png',
+water:'https://image.qwenlm.ai/public_source/500b99b8-5e5c-4fdd-8b00-d002db2b756d/105c4f037-a9d0-4047-ae87-81453ca5eaa0.png',
+milk:'https://image.qwenlm.ai/public_source/500b99b8-5e5c-4fdd-8b00-d002db2b756d/1bcb375c5-11f0-4a29-858c-0d8291158bb2.png',
+rice:'https://image.qwenlm.ai/public_source/500b99b8-5e5c-4fdd-8b00-d002db2b756d/1b778a769-e0f8-43db-b0dd-cad052c6dad9.png',
+bread:'https://image.qwenlm.ai/public_source/500b99b8-5e5c-4fdd-8b00-d002db2b756d/1dabad264-a792-4d6f-bcb1-14ee3207aa0e.png',
+sugar:'https://image.qwenlm.ai/public_source/500b99b8-5e5c-4fdd-8b00-d002db2b756d/1e32111ea-f39e-4e80-9f31-7f681f9370df.png',
+cheese:'https://image.qwenlm.ai/public_source/500b99b8-5e5c-4fdd-8b00-d002db2b756d/13e337c16-ad22-9a92-9980-f5e0442c132f.png',
+juice:'https://image.qwenlm.ai/public_source/500b99b8-5e5c-4fdd-8b00-d002db2b756d/14d57385b-d71f-9d10-8639-338e325893dc.png',
+butter:'https://image.qwenlm.ai/public_source/500b99b8-5e5c-4fdd-8b00-d002db2b756d/11a1f7472-529e-4aa8-b934-a5e16c393164.png',
+salt:'https://image.qwenlm.ai/public_source/500b99b8-5e5c-4fdd-8b00-d002db2b756d/1dad294b1-fcae-42f8-b6b8-7179f05bfb9a.png',
+coffee:'https://image.qwenlm.ai/public_source/500b99b8-5e5c-4fdd-8b00-d002db2b756d/1d6467f2a-9ebb-9d60-a5e5-e40576e1ae96.png',
+news:'https://image.qwenlm.ai/public_source/500b99b8-5e5c-4fdd-8b00-d002db2b756d/1d4952654-a357-46f1-a592-5e8a106effe3.png',
+info:'https://image.qwenlm.ai/public_source/500b99b8-5e5c-4fdd-8b00-d002db2b756d/1d61d0158-db7d-44a8-bd53-cac31e4aa70c.png',
+money:'https://image.qwenlm.ai/public_source/500b99b8-5e5c-4fdd-8b00-d002db2b756d/1dd39bd54-2ec4-447b-98c4-98e23ce6f5ae.png',
+furniture:'https://image.qwenlm.ai/public_source/500b99b8-5e5c-4fdd-8b00-d002db2b756d/126f33f8b-ad28-4c88-9378-27aab042f390.png',
+luggage:'https://image.qwenlm.ai/public_source/500b99b8-5e5c-4fdd-8b00-d002db2b756d/1ef8143c1-0cb3-4147-93cb-97786fb495f6.png',
+advice:'https://image.qwenlm.ai/public_source/500b99b8-5e5c-4fdd-8b00-d002db2b756d/110f98439-c1c6-4aad-aad5-f67e901170d3.png',
+homework:'https://image.qwenlm.ai/public_source/500b99b8-5e5c-4fdd-8b00-d002db2b756d/102e0d714-ab66-4b26-84fd-e292796e7e09.png',
+weather:'https://image.qwenlm.ai/public_source/500b99b8-5e5c-4fdd-8b00-d002db2b756d/130946081-8436-42e4-bea5-91d20b512d48.png',
+hair:'https://image.qwenlm.ai/public_source/500b99b8-5e5c-4fdd-8b00-d002db2b756d/1a78c5f24-09e8-4331-93ec-61b318aafd38.png',
+glass:'https://image.qwenlm.ai/public_source/500b99b8-5e5c-4fdd-8b00-d002db2b756d/1c2415e4d-f2cb-444e-b030-d7bdf1313b77.png'
+};
+
+const QZ={
+countable:[
+{s:"I have three ___ on my desk.",a:"apples",o:["apples","apple","an apple","apple's"],c:0,img:I.apple,ex:"apple — countable, три = apples"},
+{s:"She reads two ___ every week.",a:"books",o:["book","books","a books","book's"],c:1,img:I.books,ex:"book — countable, два = books"},
+{s:"There are five ___ in the garden.",a:"dogs",o:["a dog","dog","dogs","dog's"],c:2,img:I.dog,ex:"dog — countable, пять = dogs"},
+{s:"I need two ___ to write.",a:"pens",o:["pen","a pen","pens","pen's"],c:2,img:I.pen,ex:"pen — countable, две = pens"},
+{s:"We bought four new ___ for the kitchen.",a:"chairs",o:["chair","a chair","chair's","chairs"],c:3,img:I.chair,ex:"chair — countable, четыре = chairs"},
+{s:"There are many ___ on the street.",a:"cars",o:["a car","car","car's","cars"],c:3,img:I.car,ex:"car — countable, many = cars"},
+{s:"How many ___ are in the park?",a:"trees",o:["a tree","tree","tree's","trees"],c:3,img:I.tree,ex:"tree — countable, How many? = trees"},
+{s:"There are twenty ___ in our class.",a:"students",o:["student","a student","students","student's"],c:2,img:I.student,ex:"student — countable, двадцать = students"},
+{s:"She has two ___ at home.",a:"cats",o:["a cat","cat","cats","cat's"],c:2,img:I.cat,ex:"cat — countable, две = cats"},
+{s:"There are beautiful ___ in the vase.",a:"flowers",o:["a flower","flower","flower's","flowers"],c:3,img:I.flowers,ex:"flower — countable, много = flowers"}
+],
+uncountable:[
+{s:"Can I have some ___, please?",a:"water",o:["a water","water","waters","water's"],c:1,img:I.water,ex:"water — uncountable, some water"},
+{s:"There is ___ in the fridge.",a:"milk",o:["a milk","milks","milk","milk's"],c:2,img:I.milk,ex:"milk — uncountable, always singular"},
+{s:"We need to buy some ___.",a:"rice",o:["a rice","rices","rice","rice's"],c:2,img:I.rice,ex:"rice — uncountable"},
+{s:"Would you like some ___?",a:"bread",o:["a bread","breads","bread","bread's"],c:2,img:I.bread,ex:"bread — uncountable, some bread"},
+{s:"She put some ___ in her tea.",a:"sugar",o:["a sugar","sugars","sugar","sugar's"],c:2,img:I.sugar,ex:"sugar — uncountable"},
+{s:"I love ___ on my pizza.",a:"cheese",o:["a cheese","cheeses","cheese","cheese's"],c:2,img:I.cheese,ex:"cheese — uncountable (как продукт)"},
+{s:"Can I have a glass of ___?",a:"juice",o:["a juice","juices","juice","juice's"],c:2,img:I.juice,ex:"juice — uncountable, a glass of juice"},
+{s:"She spread ___ on the bread.",a:"butter",o:["a butter","butters","butter","butter's"],c:2,img:I.butter,ex:"butter — uncountable"},
+{s:"Add some ___ to the soup.",a:"salt",o:["a salt","salts","salt","salt's"],c:2,img:I.salt,ex:"salt — uncountable"},
+{s:"I drink ___ every morning.",a:"coffee",o:["a coffee","coffees","coffee","coffee's"],c:2,img:I.coffee,ex:"coffee — uncountable"}
+],
+exceptions:[
+{s:"The ___ is very interesting today.",a:"news",o:["a news","news","news are","newses"],c:1,img:I.news,ex:"news — всегда singular, The news is..."},
+{s:"I need some ___ about the trip.",a:"information",o:["an information","informations","information","information's"],c:2,img:I.info,ex:"information — всегда uncountable"},
+{s:"She has a lot of ___.",a:"money",o:["a money","moneys","money","money's"],c:2,img:I.money,ex:"money — всегда uncountable"},
+{s:"We bought new ___ for the living room.",a:"furniture",o:["a furniture","furnitures","furniture","furniture's"],c:2,img:I.furniture,ex:"furniture — всегда uncountable"},
+{s:"I have too much ___ for the trip.",a:"luggage",o:["a luggage","luggages","luggage","luggage's"],c:2,img:I.luggage,ex:"luggage — всегда uncountable"},
+{s:"Can you give me some ___?",a:"advice",o:["an advice","advices","advice","advice's"],c:2,img:I.advice,ex:"advice — всегда uncountable"},
+{s:"I have a lot of ___ to do tonight.",a:"homework",o:["a homework","homeworks","homework","homework's"],c:2,img:I.homework,ex:"homework — всегда uncountable"},
+{s:"The ___ is nice today.",a:"weather",o:["a weather","weathers","weather","weather's"],c:2,img:I.weather,ex:"weather — всегда uncountable"},
+{s:"The ___ are on TV.",a:"news",o:["a news","news","news is","newses"],c:1,img:I.news,ex:"news — всегда uncountable"},
+{s:"She has beautiful ___.",a:"hair",o:["a hair","hairs","hair","hair's"],c:2,img:I.hair,ex:"hair (волосы все вместе) — uncountable"}
+],
+both:[
+{s:"She has long ___.",a:"hair",o:["hair","a hair","hairs","a hairs"],c:0,img:I.hair,ex:"hair (все волосы) — uncountable"},
+{s:"There is ___ in my soup!",a:"a hair",o:["hair","a hair","hairs","a hairs"],c:1,img:I.hair,ex:"a hair (один волосок) — countable!"},
+{s:"The window is made of ___.",a:"glass",o:["a glass","glasses","glass","a glasses"],c:2,img:I.glass,ex:"glass (стекло) — uncountable"},
+{s:"I drink three ___ of water.",a:"glasses",o:["glass","a glass","glasses","a glasses"],c:2,img:I.glass,ex:"glasses (стаканы) — countable!"},
+{s:"We need some ___ to write on.",a:"paper",o:["a paper","papers","paper","a papers"],c:2,img:I.homework,ex:"paper (бумага) — uncountable"},
+{s:"The teacher gave us ___ to read.",a:"a paper",o:["paper","papers","a paper","a papers"],c:2,img:I.homework,ex:"a paper (статья) — countable!"},
+{s:"I want ___ as a pet.",a:"a chicken",o:["chicken","a chicken","chickens","a chickens"],c:1,img:I.dog,ex:"a chicken (птица) — countable!"},
+{s:"Let's eat ___ for dinner.",a:"chicken",o:["a chicken","chickens","chicken","a chickens"],c:2,img:I.dog,ex:"chicken (мясо) — uncountable!"},
+{s:"Turn on the ___, please.",a:"lights",o:["light","a light","lights","a lights"],c:2,img:I.info,ex:"lights (лампочки) — countable!"},
+{s:"The ___ is too bright.",a:"light",o:["a light","lights","light","a lights"],c:2,img:I.info,ex:"light (свет) — uncountable!"}
+]
+};
+
+const MCQ=[
+{s:"There is ___ on the table.",o:["some water","a water","many water","waters"],c:0,ex:"water — uncountable, some water"},
+{s:"I have ___ in my pocket.",o:["some money","a money","many money","moneys"],c:0,ex:"money — uncountable, some money"},
+{s:"She bought three ___.",o:["apples","apple","a apples","apple's"],c:0,ex:"apple — countable, три = apples"},
+{s:"There are ___ in the garden.",o:["many flowers","much flowers","a flower","flower"],c:0,ex:"flowers — countable, many flowers"},
+{s:"Can I have ___ cheese, please?",o:["some","a","many","an"],c:0,ex:"cheese — uncountable, some cheese"},
+{s:"How ___ sugar do you need?",o:["much","many","a","an"],c:0,ex:"sugar — uncountable, How much?"},
+{s:"How ___ books did you read?",o:["many","much","a","an"],c:0,ex:"books — countable, How many?"},
+{s:"The ___ is very interesting.",o:["news","a news","newses","newses are"],c:0,ex:"news — uncountable, always singular"},
+{s:"We need new ___.",o:["furniture","a furniture","furnitures","furniture's"],c:0,ex:"furniture — uncountable"},
+{s:"She gave me good ___.",o:["advice","an advice","advices","a advices"],c:0,ex:"advice — uncountable"}
+];
+
+const WRQ=[
+{s:"I need some ___ (вода).",h:"water / a water / waters",a:"water",ex:"water — uncountable"},
+{s:"She has three ___ (кошка).",h:"cat / cats / a cats",a:"cats",ex:"cat — countable, мн.ч."},
+{s:"There is ___ (молоко) in the glass.",h:"a milk / milks / milk",a:"milk",ex:"milk — uncountable"},
+{s:"How many ___ (книга) are there?",h:"book / books / a books",a:"books",ex:"book — countable, How many? = books"},
+{s:"I need some ___ (информация).",h:"an information / informations / information",a:"information",ex:"information — uncountable"},
+{s:"There are two ___ (стул) in the room.",h:"chair / chairs / a chairs",a:"chairs",ex:"chair — countable, два = chairs"},
+{s:"Can I have some ___ (хлеб)?",h:"a bread / breads / bread",a:"bread",ex:"bread — uncountable"},
+{s:"The ___ (новости) is good today.",h:"a news / newses / news",a:"news",ex:"news — uncountable"},
+{s:"She bought five ___ (яблоко).",h:"apple / apples / a apples",a:"apples",ex:"apple — countable, пять = apples"},
+{s:"I have a lot of ___ (домашняя работа).",h:"a homework / homeworks / homework",a:"homework",ex:"homework — uncountable"}
+];
+
+const MW=[{w:"apple",t:"countable"},{w:"water",t:"uncountable"},{w:"book",t:"countable"},{w:"milk",t:"uncountable"},{w:"dog",t:"countable"},{w:"bread",t:"uncountable"},{w:"chair",t:"countable"},{w:"rice",t:"uncountable"},{w:"cat",t:"countable"},{w:"cheese",t:"uncountable"}];
+
+const TXTS={
+countable:{
+parts:[
+{before:"My name is Tom. I have ",hint:"два кота",a:"two cats",after:" at home."},
+{before:" I also have ",hint:"три собаки",a:"three dogs",after:" and "},
+{before:"",hint:"пять книг",a:"five books",after:" on my shelf."},
+{before:" My friend has ",hint:"одна машина",a:"a car",after:" and "},
+{before:"",hint:"четыре стула",a:"four chairs",after:" in his kitchen."},
+{before:" There are ",hint:"много деревьев",a:"many trees",after:" in the park."},
+{before:" How many ",hint:"учеников",a:"students",after:" are in your class?"},
+{before:" I can see ",hint:"семь цветов",a:"seven flowers",after:" in the garden."}
+],
+exp:"Все слова в этом тексте — countable (исчисляемые). Мы использовали числительные и many."
+},
+uncountable:{
+parts:[
+{before:"For breakfast I have ",hint:"немного молока",a:"some milk",after:" and "},
+{before:"",hint:"немного хлеба",a:"some bread",after:"."},
+{before:" I drink ",hint:"кофе",a:"coffee",after:" every morning."},
+{before:" I put ",hint:"немного сахара",a:"some sugar",after:" in my tea."},
+{before:" I also like ",hint:"немного сыра",a:"some cheese",after:" on my "},
+{before:"",hint:"хлеб",a:"bread",after:"."},
+{before:" How much ",hint:"воды",a:"water",after:" do you need?"},
+{before:" I don't need ",hint:"много соли",a:"much salt",after:" in my food."}
+],
+exp:"Все слова — uncountable (неисчисляемые). Мы использовали some, much, How much."
+},
+exceptions:{
+parts:[
+{before:"I listen to the ",hint:"новости",a:"news",after:" every day."},
+{before:" The ",hint:"новости",a:"news",after:" is always interesting."},
+{before:" I need some ",hint:"информация",a:"information",after:" about the school."},
+{before:" My mother has a lot of ",hint:"деньги",a:"money",after:" in the bank."},
+{before:" We bought new ",hint:"мебель",a:"furniture",after:" for our house."},
+{before:" He gave me good ",hint:"совет",a:"advice",after:" about my homework."},
+{before:" I have a lot of ",hint:"домашняя работа",a:"homework",after:" tonight."},
+{before:" The ",hint:"погода",a:"weather",after:" is nice today."}
+],
+exp:"Все эти слова — исключения! Они всегда uncountable, даже если кажутся другими."
+},
+both:{
+parts:[
+{before:"There is ",hint:"один волосок",a:"a hair",after:" in my soup!"},
+{before:" But she has beautiful ",hint:"волосы",a:"hair",after:" on her head."},
+{before:" I need ",hint:"стекло",a:"glass",after:" to fix the window."},
+{before:" Can you give me ",hint:"стакан",a:"a glass",after:" of water?"},
+{before:" I want ",hint:"курица — птица",a:"a chicken",after:" as a pet."},
+{before:" Let's eat ",hint:"курица — мясо",a:"chicken",after:" for dinner."},
+{before:" The teacher gave us ",hint:"статья",a:"a paper",after:" to read."},
+{before:" I need some ",hint:"бумага",a:"paper",after:" to draw on."}
+],
+exp:"Эти слова могут быть и countable, и uncountable — всё зависит от значения!"
+}
+};
+
+const JCATS=[
+{name:"🍎 Countable",qs:[
+{q:"I have three ___ (яблоки) on my desk.",a:"apples",img:I.apple},
+{q:"She reads two ___ (книги) every week.",a:"books",img:I.books},
+{q:"There are five ___ (собаки) in the garden.",a:"dogs",img:I.dog},
+{q:"We bought four new ___ (стулья) for the kitchen.",a:"chairs",img:I.chair},
+{q:"How many ___ (деревья) are in the park?",a:"trees",img:I.tree}
+]},
+{name:"💧 Uncountable",qs:[
+{q:"Can I have some ___ (вода), please?",a:"water",img:I.water},
+{q:"There is ___ (молоко) in the fridge.",a:"milk",img:I.milk},
+{q:"We need to buy some ___ (рис).",a:"rice",img:I.rice},
+{q:"She put some ___ (сахар) in her tea.",a:"sugar",img:I.sugar},
+{q:"I drink ___ (кофе) every morning.",a:"coffee",img:I.coffee}
+]},
+{name:"⚠️ Exceptions",qs:[
+{q:"The ___ (новости) is very interesting today.",a:"news",img:I.news},
+{q:"I need some ___ (информация) about the trip.",a:"information",img:I.info},
+{q:"She has a lot of ___ (деньги).",a:"money",img:I.money},
+{q:"I have a lot of ___ (домашняя работа) to do.",a:"homework",img:I.homework},
+{q:"Can you give me some ___ (совет)?",a:"advice",img:I.advice}
+]},
+{name:"🔄 Both",qs:[
+{q:"She has long ___ (волосы).",a:"hair",img:I.hair},
+{q:"The window is made of ___ (стекло).",a:"glass",img:I.glass},
+{q:"Let's eat ___ (курица — мясо) for dinner.",a:"chicken",img:I.dog},
+{q:"Turn on the ___ (лампочки), please.",a:"lights",img:I.info},
+{q:"I need some ___ (бумага) to draw on.",a:"paper",img:I.homework}
+]},
+{name:"🎯 Mixed",qs:[
+{q:"There are many ___ (машины) on the street.",a:"cars",img:I.car},
+{q:"Would you like some ___ (хлеб)?",a:"bread",img:I.bread},
+{q:"She has two ___ (кошки) at home.",a:"cats",img:I.cat},
+{q:"The ___ (погода) is nice today.",a:"weather",img:I.weather},
+{q:"There are beautiful ___ (цветы) in the vase.",a:"flowers",img:I.flowers}
+]}
+];
+
+let tScore=0,tCorrect=0;
+let qzSt={};
+let mSt={sel:null,c:0,w:0,r:10};
+let m2St={cur:0,c:0,w:0,ans:false};
+let w3St={cur:0,c:0,w:0,ans:false};
+let jSt={score:0,used:{}};
+let curJ=null;
+
+function updScore(){document.getElementById('tScore').textContent=tScore;document.getElementById('tCorrect').textContent=tCorrect}
+
+function confetti(){
+const c=document.getElementById('conf');
+const cols=['#4A90D9','#FF6B6B','#FFD93D','#6BCB77','#A66CFF','#FF8C42','#FF6B9D'];
+for(let i=0;i<60;i++){const p=document.createElement('div');p.className='cfp';p.style.left=Math.random()*100+'%';p.style.backgroundColor=cols[Math.floor(Math.random()*cols.length)];p.style.animationDelay=Math.random()*2+'s';p.style.animationDuration=(2+Math.random()*2)+'s';p.style.width=(6+Math.random()*8)+'px';p.style.height=(6+Math.random()*8)+'px';p.style.borderRadius=Math.random()>0.5?'50%':'2px';c.appendChild(p)}
+setTimeout(()=>{c.innerHTML=''},4000)}
+
+document.querySelectorAll('.tb').forEach(btn=>{
+btn.addEventListener('click',function(){
+document.querySelectorAll('.tc').forEach(t=>t.classList.remove('act'));
+document.querySelectorAll('.tb').forEach(b=>b.classList.remove('act'));
+document.getElementById(this.dataset.tab).classList.add('act');
+this.classList.add('act');
+playS('click');
+if(this.dataset.tab==='tab-jeopardy')initJeopardy();
+})});
+
+document.querySelectorAll('.sub').forEach(btn=>{
+btn.addEventListener('click',function(){
+const sec=this.dataset.section;
+document.querySelectorAll('#tab-'+sec+' .span').forEach(p=>p.classList.remove('act'));
+document.querySelectorAll('#tab-'+sec+' .sub').forEach(b=>b.classList.remove('act'));
+document.getElementById(sec+'-'+this.dataset.sub).classList.add('act');
+this.classList.add('act');
+playS('click');
+})});
+
+document.querySelectorAll('.gnb').forEach(btn=>{
+btn.addEventListener('click',function(){
+document.querySelectorAll('.gp').forEach(p=>p.classList.remove('act'));
+document.querySelectorAll('.gnb').forEach(b=>b.classList.remove('act'));
+document.getElementById(this.dataset.game).classList.add('act');
+this.classList.add('act');
+playS('click');
+if(this.dataset.game==='game1')initMatch();
+if(this.dataset.game==='game2')initMC();
+if(this.dataset.game==='game3')initWR();
+})});
+
+function buildTexts(){
+Object.keys(TXTS).forEach(key=>{
+const t=TXTS[key],el=document.getElementById(key+'-text');
+let html='';
+t.parts.forEach((p,i)=>{
+html+=p.before;
+html+='<span class="blk-wrap"><div class="blk-hint">📝 '+p.hint+'</div><input type="text" class="blk" id="'+key+'-i'+i+'" placeholder="впиши..." autocomplete="off"></span>';
+html+=p.after+' ';
+});
+el.innerHTML=html;
+});
+}
+
+function checkText(key){
+const t=TXTS[key];
+let correct=0;
+t.parts.forEach((p,i)=>{
+const inp=document.getElementById(key+'-i'+i);
+const val=inp.value.trim().toLowerCase(),ans=p.a.toLowerCase();
+if(val===ans){inp.classList.add('ok');correct++}
+else{inp.classList.add('no');inp.value=p.a}
+inp.disabled=true;
+});
+const res=document.getElementById(key+'-tr');
+res.className='tr vis '+(correct===t.parts.length?'ok':'no');
+res.innerHTML=(correct===t.parts.length?'🎉 Отлично! ':correct>0?'💪 Неплохо! ':'😕 ')+correct+'/'+t.parts.length+' верно! '+t.exp;
+if(correct>0){tScore+=correct;tCorrect+=correct;updScore();playS(correct===t.parts.length?'win':'ok')}
+else playS('no');
+}
+
+function startQuiz(type){
+if(!qzSt[type])qzSt[type]={cur:0,sc:0,ans:false};
+qzSt[type].cur=0;qzSt[type].sc=0;qzSt[type].ans=false;
+const pf=type==='countable'?'cq':type==='uncountable'?'uq':type==='exceptions'?'eq':'bq';
+document.getElementById(pf+'-start').style.display='none';
+document.getElementById(pf+'-cont').style.display='block';
+renderQ(type,pf);
+}
+
+function renderQ(type,pf){
+const st=qzSt[type];
+if(st.cur>=QZ[type].length){showQR(type,pf);return}
+const q=QZ[type][st.cur],n=st.cur+1,t=QZ[type].length,pct=(n/t)*100;
+document.getElementById(pf+'-n').textContent=n;
+document.getElementById(pf+'-p').style.width=pct+'%';
+document.getElementById(pf+'-sc').textContent=st.sc;
+const card=document.getElementById(pf+'-c');
+let optsHtml='';
+q.o.forEach((o,i)=>{optsHtml+='<button class="qopt" data-idx="'+i+'">'+o+'</button>'});
+card.innerHTML='<div class="qic"><img src="'+q.img+'" alt="'+q.a+'" loading="lazy"></div><div class="qq">'+q.s.replace('___','<span class="bl">?</span>')+'</div><div class="qo">'+optsHtml+'</div><div class="ae" id="'+pf+'-exp"></div><div style="text-align:center"><button class="nb" id="'+pf+'-nb" onclick="nextQ(\''+type+'\',\''+pf+'\')">Далее →</button></div>';
+card.style.animation='none';card.offsetHeight;card.style.animation='si 0.4s ease';
+st.ans=false;
+card.querySelectorAll('.qopt').forEach(btn=>{
+btn.addEventListener('click',function(){ansQ(type,pf,parseInt(this.dataset.idx))});
+});
+}
+
+function ansQ(type,pf,idx){
+const st=qzSt[type];if(st.ans)return;st.ans=true;
+const q=QZ[type][st.cur],ok=idx===q.c;
+const opts=document.getElementById(pf+'-c').querySelectorAll('.qopt');
+opts.forEach((o,i)=>{
+o.style.pointerEvents='none';
+if(i===q.c)o.classList.add('ok');
+if(i===idx&&!ok)o.classList.add('no');
+});
+if(ok){st.sc++;tScore++;tCorrect++;playS('ok')}else playS('no');
+document.getElementById(pf+'-sc').textContent=st.sc;updScore();
+const exp=document.getElementById(pf+'-exp');
+exp.className='ae vis '+(ok?'ok':'no');
+exp.innerHTML=(ok?'✅ ':'❌ ')+q.ex;
+document.getElementById(pf+'-nb').classList.add('vis');
+}
+
+function nextQ(type,pf){qzSt[type].cur++;renderQ(type,pf)}
+
+function showQR(type,pf){
+const st=qzSt[type],t=QZ[type].length,s=st.sc,pct=Math.round((s/t)*100);
+const stars=pct>=90?'⭐⭐⭐':pct>=70?'⭐⭐':pct>=50?'⭐':'';
+const fb=pct>=90?'Отлично! Ты супер! 🎉':pct>=70?'Хорошо! Ещё немного! 💪':pct>=50?'Неплохо! Повтори теорию! 📖':'Нужно подучить! 📚';
+const card=document.getElementById(pf+'-c');
+card.innerHTML='<div class="qr"><div class="rst">'+stars+'</div><div class="rs">'+s+'/'+t+'</div><div class="rf">'+fb+'</div><div class="rd"><div class="rc"><div class="la">K1 — Точность</div><div class="sc">'+Math.min(10,s)+'/10</div></div><div class="rc"><div class="la">K2 — Понимание</div><div class="sc">'+Math.min(10,Math.floor(s*0.9))+'/10</div></div><div class="rc"><div class="la">K3 — Применение</div><div class="sc">'+Math.min(10,Math.floor(s*0.85))+'/10</div></div><div class="rc"><div class="la">K4 — Уверенность</div><div class="sc">'+Math.min(10,Math.floor(s*0.8))+'/10</div></div></div><button class="rb2" onclick="restartQ(\''+type+'\',\''+pf+'\')">🔄 Заново</button></div>';
+if(pct>=70){playS('win');confetti()}
+}
+
+function restartQ(type,pf){qzSt[type]=null;startQuiz(type)}
+
+function initMatch(){
+mSt={sel:null,c:0,w:0,r:10};
+document.getElementById('mc-c').textContent='0';document.getElementById('mc-w').textContent='0';document.getElementById('mc-r').textContent='10';
+const left=document.getElementById('mL'),right=document.getElementById('mR');
+const shuffled=[...MW].sort(()=>Math.random()-0.5);
+left.innerHTML='<div class="mct co">🍎 Слова</div>';
+right.innerHTML='<div class="mct un">Категория</div>';
+shuffled.forEach((item,i)=>{
+const c=document.createElement('div');c.className='mwc';c.textContent=item.w;c.dataset.type=item.t;c.dataset.idx=i;
+c.addEventListener('click',function(){selMW(this)});
+left.appendChild(c);
+});
+const cb=document.createElement('div');cb.className='mwc';cb.textContent='🍎 Countable';cb.dataset.type='countable';
+cb.style.background='#E8F5E9';cb.style.borderColor='#A5D6A7';
+cb.addEventListener('click',function(){checkMW(this)});
+right.appendChild(cb);
+const ub=document.createElement('div');ub.className='mwc';ub.textContent='🥛 Uncountable';ub.dataset.type='uncountable';
+ub.style.background='#FFF3E0';ub.style.borderColor='#FFCC80';
+ub.addEventListener('click',function(){checkMW(this)});
+right.appendChild(ub);
+}
+
+function selMW(card){
+if(card.classList.contains('mat'))return;playS('click');
+document.querySelectorAll('#mL .mwc').forEach(c=>c.classList.remove('sel'));
+card.classList.add('sel');mSt.sel=card;
+}
+
+function checkMW(catBtn){
+if(!mSt.sel)return;
+const wt=mSt.sel.dataset.type,ct=catBtn.dataset.type;
+if(wt===ct){
+mSt.c++;mSt.r--;
+mSt.sel.classList.add('mat');mSt.sel.classList.remove('sel');
+playS('ok');
+document.getElementById('mc-c').textContent=mSt.c;document.getElementById('mc-r').textContent=mSt.r;
+if(mSt.r===0){playS('win');confetti();tScore+=mSt.c;tCorrect+=mSt.c;updScore();setTimeout(()=>alert('🎉 Все верно! '+mSt.c+'/10!'),500)}
+}else{
+mSt.w++;mSt.sel.classList.add('wf');playS('no');
+document.getElementById('mc-w').textContent=mSt.w;
+setTimeout(()=>{mSt.sel.classList.remove('wf','sel');mSt.sel=null},600);
+}
+mSt.sel=null;
+}
+
+function initMC(){
+m2St={cur:0,c:0,w:0,ans:false};
+document.getElementById('m2-c').textContent='0';document.getElementById('m2-w').textContent='0';
+document.getElementById('m2-n').textContent='1';document.getElementById('m2-next').style.display='none';
+renderMC();
+}
+
+function renderMC(){
+if(m2St.cur>=MCQ.length){showMCR();return}
+const q=MCQ[m2St.cur];document.getElementById('m2-n').textContent=m2St.cur+1;
+const area=document.getElementById('m2-area');
+let optsHtml='';
+q.o.forEach((o,i)=>{optsHtml+='<button class="mcop" data-idx="'+i+'">'+o+'</button>'});
+area.innerHTML='<div class="mcs">'+q.s.replace('___','<span class="bl">?</span>')+'</div><div class="mco">'+optsHtml+'</div><div class="mfb" id="m2-fb"></div>';
+m2St.ans=false;
+area.querySelectorAll('.mcop').forEach(btn=>{
+btn.addEventListener('click',function(){ansMC(parseInt(this.dataset.idx))});
+});
+}
+
+function ansMC(idx){
+if(m2St.ans)return;m2St.ans=true;
+const q=MCQ[m2St.cur],ok=idx===q.c;
+document.querySelectorAll('.mcop').forEach((o,i)=>{
+o.style.pointerEvents='none';if(i===q.c)o.classList.add('ok');if(i===idx&&!ok)o.classList.add('no');
+});
+if(ok){m2St.c++;tScore++;tCorrect++;playS('ok')}else{m2St.w++;playS('no')}
+document.getElementById('m2-c').textContent=m2St.c;document.getElementById('m2-w').textContent=m2St.w;updScore();
+document.getElementById('m2-fb').innerHTML=(ok?'✅ ':'❌ ')+q.ex;
+document.getElementById('m2-next').style.display='inline-block';
+}
+
+function nextMC(){m2St.cur++;document.getElementById('m2-next').style.display='none';renderMC()}
+
+function showMCR(){
+const t=MCQ.length,s=m2St.c,pct=Math.round((s/t)*100);
+const stars=pct>=90?'⭐⭐⭐':pct>=70?'⭐⭐':pct>=50?'⭐':'';
+document.getElementById('m2-area').innerHTML='<div class="qr"><div class="rst">'+stars+'</div><div class="rs">'+s+'/'+t+'</div><div class="rf">'+(pct>=70?'Отлично! 🎉':'Попробуй ещё! 💪')+'</div><button class="rb2" onclick="initMC()">🔄 Заново</button></div>';
+if(pct>=70){playS('win');confetti()}
+}
+
+function initWR(){
+w3St={cur:0,c:0,w:0,ans:false};
+document.getElementById('w3-c').textContent='0';document.getElementById('w3-w').textContent='0';
+document.getElementById('w3-n').textContent='1';document.getElementById('w3-next').style.display='none';
+document.getElementById('w3-check').disabled=false;renderWR();
+}
+
+function renderWR(){
+if(w3St.cur>=WRQ.length){showWRR();return}
+const q=WRQ[w3St.cur];document.getElementById('w3-n').textContent=w3St.cur+1;
+document.getElementById('w3-area').innerHTML='<div class="wse">'+q.s+'</div><input type="text" class="wi" id="w3-in" placeholder="Впиши слово..." autocomplete="off"><div class="wh" id="w3-h">Подсказка: '+q.h+'</div><div class="mfb" id="w3-fb"></div>';
+const inp=document.getElementById('w3-in');
+inp.addEventListener('keypress',function(e){if(e.key==='Enter')checkWR()});
+inp.focus();w3St.ans=false;
+}
+
+function checkWR(){
+if(w3St.ans)return;
+const inp=document.getElementById('w3-in'),ans=inp.value.trim().toLowerCase();if(!ans)return;
+w3St.ans=true;const q=WRQ[w3St.cur],ok=ans===q.a.toLowerCase();
+if(ok){inp.classList.add('ok');w3St.c++;tScore++;tCorrect++;playS('ok');document.getElementById('w3-fb').innerHTML='✅ Верно! '+q.ex}
+else{inp.classList.add('no');w3St.w++;playS('no');document.getElementById('w3-fb').innerHTML='❌ Неверно. Ответ: <strong>'+q.a+'</strong>. '+q.ex}
+inp.disabled=true;document.getElementById('w3-c').textContent=w3St.c;document.getElementById('w3-w').textContent=w3St.w;
+document.getElementById('w3-h').textContent='';updScore();document.getElementById('w3-next').style.display='inline-block';
+}
+
+function nextWR(){w3St.cur++;document.getElementById('w3-next').style.display='none';renderWR()}
+
+function showWRR(){
+const t=WRQ.length,s=w3St.c,pct=Math.round((s/t)*100);
+const stars=pct>=90?'⭐⭐⭐':pct>=70?'⭐⭐':pct>=50?'⭐':'';
+document.getElementById('w3-area').innerHTML='<div class="qr"><div class="rst">'+stars+'</div><div class="rs">'+s+'/'+t+'</div><div class="rf">'+(pct>=70?'Отлично! 🎉':'Попробуй ещё! 💪')+'</div><button class="rb2" onclick="initWR()">🔄 Заново</button></div>';
+if(pct>=70){playS('win');confetti()}
+}
+
+function initJeopardy(){
+jSt={score:0,used:{}};document.getElementById('j-score').textContent='0';
+const grid=document.getElementById('j-grid');grid.innerHTML='';
+JCATS.forEach(cat=>{const h=document.createElement('div');h.className='jcat';h.textContent=cat.name;grid.appendChild(h)});
+for(let r=0;r<5;r++){
+const pts=[100,200,300,400,500][r];
+for(let c=0;c<5;c++){
+const cell=document.createElement('div');cell.className='jcl';cell.textContent=pts;
+cell.dataset.cat=c;cell.dataset.row=r;cell.dataset.pts=pts;
+cell.addEventListener('click',function(){openJ(parseInt(this.dataset.cat),parseInt(this.dataset.row),parseInt(this.dataset.pts))});
+grid.appendChild(cell);
+}
+}
+}
+
+function openJ(cat,row,pts){
+const key=cat+'-'+row;if(jSt.used[key])return;
+jSt.used[key]=true;curJ={cat,row,pts,key};
+const q=JCATS[cat].qs[row];
+document.getElementById('jm-cat').textContent=JCATS[cat].name;
+document.getElementById('jm-pts').textContent=pts+' очков';
+document.getElementById('qm-q').textContent=q.q.replace('___','___');
+const img=document.getElementById('jm-img');
+if(q.img){img.src=q.img;img.style.display='block'}else img.style.display='none';
+document.getElementById('jm-in').value='';document.getElementById('jm-in').className='ji';
+document.getElementById('jm-in').disabled=false;document.getElementById('jm-in').focus();
+document.getElementById('jm-fb').textContent='';document.getElementById('jm-nw').style.display='none';
+document.getElementById('jm-sub').style.display='inline-block';
+document.getElementById('j-modal').classList.add('act');
+}
+
+function submitJ(){
+const inp=document.getElementById('jm-in'),ans=inp.value.trim().toLowerCase();if(!ans)return;
+const q=JCATS[curJ.cat].qs[curJ.row];
+const ok=ans===q.a.toLowerCase();
+if(ok){inp.classList.add('ok');jSt.score+=curJ.pts;tScore+=curJ.pts;tCorrect++;playS('win');document.getElementById('jm-fb').innerHTML='✅ Правильно! +'+curJ.pts+' очков!'}
+else{inp.classList.add('no');playS('no');document.getElementById('jm-fb').innerHTML='❌ Неверно! Правильный ответ: <strong>'+q.a+'</strong>'}
+inp.disabled=true;document.getElementById('jm-sub').style.display='none';
+document.getElementById('jm-nw').style.display='block';
+document.getElementById('j-score').textContent=jSt.score;updScore();
+}
+
+function closeJ(){
+document.getElementById('j-modal').classList.remove('act');
+const cell=document.querySelector('.jcl[data-cat="'+curJ.cat+'"][data-row="'+curJ.row+'"]');
+if(cell)cell.classList.add('used');
+if(Object.keys(jSt.used).length===25){
+setTimeout(()=>{alert('🏆 Игра окончена! Твой счёт: '+jSt.score+'/1500')},300);
+}
+}
+
+document.addEventListener('DOMContentLoaded',function(){
+buildTexts();initMatch();initMC();initWR();
+});
+</script>
+</body>
+</html>
+
